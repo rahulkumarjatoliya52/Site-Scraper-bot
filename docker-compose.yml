@@ -1,0 +1,11 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      COOKIES_FILE: /app/cookies/cookies.txt
+    volumes:
+      - ./data:/app/data
+      - ./cookies:/app/cookies:ro
+    restart: unless-stopped
