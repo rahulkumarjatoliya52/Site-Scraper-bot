@@ -1,0 +1,6 @@
+telethon>=1.36,<2
+cryptg
+python-dotenv
+yt-dlp[default]
+gallery-dl
+beautifulsoup4
