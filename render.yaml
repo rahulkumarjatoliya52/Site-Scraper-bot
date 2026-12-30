@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: media-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: SCRAPE_CHANNEL_ID
+        sync: false
+      - key: COOKIES_FILE
+        value: /etc/secrets/cookies.txt
+      - key: MAX_MB
+        value: "500"
+      - key: MAX_JOBS
+        value: "1"
+      - key: MAX_ITEMS
+        value: "25"
+      - key: UPLOAD_CONNS
+        value: "2"
